@@ -58,6 +58,7 @@ Tato sekce obsahuje seznam funkcí systému TermIt.
   - Správa uživatelů je pak řízení touto službou
 - Veřejné uživatelské rozhraní pro prohlížení slovníků a pojmů
   - Lze vypnout
+  - Lze zakázat přístup ke konkrétnímu slovníku (pomocí seznamu řízení přístupu a role anonymního uživatele)
 - REST API s dokumentací v souladu se standardem [OpenAPI](https://www.openapis.org/)
 - Přehled naposled změněných a komentovaných pojmů na nástěnce aplikace
 - Základní statistiky
