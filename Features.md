@@ -58,6 +58,7 @@ This page contains the list of features supported by TermIt. For Czech version, 
     - User management is then handled by this service
 - Public user interface for viewing glossaries and concepts
     - Can be disabled
+    - Public access to a single vocabulary can be disabled via access control and the anonymous user role
 - REST API with documentation compliant with the [OpenAPI](https://www.openapis.org/) standard
 - Dashboard overview of recently changed and commented concepts
 - Basic statistics
