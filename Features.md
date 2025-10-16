@@ -1,4 +1,4 @@
-This page contains the list of features supported by TermIt. For Czech version, see [Funkce](./funkce)
+This page contains the list of features supported by TermIt. For Czech version, see [Funkce](./Funkce).
 
 ## Glossary Management
 
