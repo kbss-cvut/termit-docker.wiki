@@ -56,6 +56,12 @@ Tato sekce obsahuje seznam funkcí systému TermIt.
 - Registrace/obnova hesla pomocí emailového odkazu
 - Propojení s autentizační službou (standard OAuth2/OIDC)
   - Správa uživatelů je pak řízení touto službou
+- Personal access tokens: bearer tokeny s delší dobou expirace pro API autentizaci bez přihlašovacích údajů uživatele
+    - Uživatelé mohou tokeny vygenerovat v uživatelském profilu.
+    - Jakmile je token vygenerován, nelze jeho expiraci upravit. Musí být vygenerován nový token.
+    - Smazání tokenu v uživatelském rozhraní token zneplatní a není možné ho nadále použít k autentizaci.
+    - Pro autentizaci s API se token používá v HTTP hlavičce: `Authentication: Bearer <TOKEN>`.
+    - Všechny akce provedené pomocí tokenu jsou autorizovány přidruženým uživatelem.
 - Veřejné uživatelské rozhraní pro prohlížení slovníků a pojmů
   - Lze vypnout
   - Lze zakázat přístup ke konkrétnímu slovníku (pomocí seznamu řízení přístupu a role anonymního uživatele)
