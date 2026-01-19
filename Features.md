@@ -56,6 +56,12 @@ This page contains the list of features supported by TermIt. For Czech version, 
 - Registration/password reset via email link
 - Integration with an authentication service (standard OAuth2/OIDC)
     - User management is then handled by this service
+- Personal access tokens: a long-life bearer token for authentication with the API without user credentials
+    - Users can generate them in the UI in the user profile.
+    - Once generated, the token expiration cannot be modified. A new token must be issued.
+    - Deleting the token in the UI revokes the token, and it cannot be used for authentication anymore.
+    - For authentication with the API, the token is used in the HTTP authentication header: `Authentication: Bearer <TOKEN>`.
+    - All actions performed with the token are authorized by the user associated with the token.
 - Public user interface for viewing glossaries and concepts
     - Can be disabled
     - Public access to a single vocabulary can be disabled via access control and the anonymous user role
